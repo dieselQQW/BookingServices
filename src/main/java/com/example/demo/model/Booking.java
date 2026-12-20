@@ -24,7 +24,6 @@ public class Booking {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "booking_id")
     private Integer id;
-
     @Generated
     @Column(name = "booking_number", updatable = false)
     private UUID bookingNumber;
