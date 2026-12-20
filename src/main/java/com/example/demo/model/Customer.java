@@ -24,5 +24,5 @@ public class Customer {
     @Column(name = "patronymic") private String patronymic;
     @Column(name = "birth_date") private LocalDate birth_date;
     @Column(name = "email") private String email;
-    @Column(name = "phone_number") private String phone_number;
+    @Column(name = "phone_num") private String phone_num;
 }
