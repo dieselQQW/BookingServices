@@ -19,10 +19,10 @@ public class Customer {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "customer_id")
     private Integer id;
-    @Column(name = "first_name") private String first_name;
-    @Column(name = "last_name") private String last_name;
+    @Column(name = "first_name") private String firstName;
+    @Column(name = "last_name") private String lastName;
     @Column(name = "patronymic") private String patronymic;
-    @Column(name = "birth_date") private LocalDate birth_date;
+    @Column(name = "birth_date") private LocalDate birthDate;
     @Column(name = "email") private String email;
-    @Column(name = "phone_num") private String phone_num;
+    @Column(name = "phone_num") private String phoneNumber;
 }

@@ -14,23 +14,23 @@ public class CustomerMapper {
     }
 
     public void updateEntity(Customer customer, CustomerRequest request) {
-        customer.setFirst_name(request.firstName());
-        customer.setLast_name(request.lastName());
+        customer.setFirstName(request.firstName());
+        customer.setLastName(request.lastName());
         customer.setPatronymic(request.patronymic());
-        customer.setBirth_date(request.birthDate());
+        customer.setBirthDate(request.birthDate());
         customer.setEmail(request.email());
-        customer.setPhone_num(request.phoneNumber());
+        customer.setPhoneNumber(request.phoneNumber());
     }
 
     public CustomerResponse toResponse(Customer customer) {
         return new CustomerResponse(
                 customer.getId(),
-                customer.getFirst_name(),
-                customer.getLast_name(),
+                customer.getFirstName(),
+                customer.getLastName(),
                 customer.getPatronymic(),
-                customer.getBirth_date(),
+                customer.getBirthDate(),
                 customer.getEmail(),
-                customer.getPhone_num()
+                customer.getPhoneNumber()
         );
     }
 }

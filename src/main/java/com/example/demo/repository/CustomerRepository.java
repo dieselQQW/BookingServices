@@ -8,11 +8,11 @@ import org.springframework.data.repository.query.Param;
 import java.util.List;
 
 public interface CustomerRepository extends JpaRepository<Customer, Integer> {
-    boolean existsByPhoneNumber(String phoneNum);
+    boolean existsByPhoneNumber(String phoneNumber);
     @Query("SELECT c " +
             "FROM Customer c " +
-            "WHERE c.first_name = :firstName " +
-            "AND c.last_name = :secondName " +
+            "WHERE c.firstName = :firstName " +
+            "AND c.lastName = :secondName " +
             "AND c.patronymic = :patronymic ")
     List<Customer> findByFullName(@Param("firstName") String firstName,
                                   @Param("secondName") String secondName,
