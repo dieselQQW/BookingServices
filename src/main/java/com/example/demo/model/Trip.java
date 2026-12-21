@@ -10,6 +10,7 @@ import lombok.Setter;
 import org.hibernate.annotations.JdbcTypeCode;
 import org.hibernate.type.SqlTypes;
 
+import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 @Entity
@@ -37,4 +38,5 @@ public class Trip {
     @Column(name = "arrival_city") private String arrivalCity;
     @Column(name = "departure_date") private LocalDateTime departureDate;
     @Column(name = "arrival_date") private LocalDateTime arrivalDate;
+    @Column(name = "price") private BigDecimal price;
 }
