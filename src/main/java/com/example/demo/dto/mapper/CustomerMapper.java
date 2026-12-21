@@ -19,7 +19,7 @@ public class CustomerMapper {
         customer.setPatronymic(request.patronymic());
         customer.setBirth_date(request.birthDate());
         customer.setEmail(request.email());
-        customer.getPhone_num(request.phoneNumber());
+        customer.setPhone_num(request.phoneNumber());
     }
 
     public CustomerResponse toResponse(Customer customer) {
